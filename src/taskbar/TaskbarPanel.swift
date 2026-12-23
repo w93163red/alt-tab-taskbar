@@ -1,0 +1,48 @@
+import Cocoa
+
+class TaskbarPanel: NSPanel, SwitcherAuxiliarySurface {
+    var taskbarView: TaskbarView!
+    var screenUuid: ScreenUuid
+
+    init(screenUuid: ScreenUuid) {
+        self.screenUuid = screenUuid
+        super.init(contentRect: .zero, styleMask: [.borderless, .nonactivatingPanel],
+            backing: .buffered, defer: false)
+        isFloatingPanel = true
+        // Use dock window level (20) so taskbar stays above maximized windows
+        // This is the same level macOS Dock uses
+        level = NSWindow.Level(rawValue: Int(CGWindowLevelForKey(.dockWindow)))
+        collectionBehavior = [.canJoinAllSpaces, .stationary]
+        hidesOnDeactivate = false
+        titleVisibility = .hidden
+        backgroundColor = .clear
+        animationBehavior = .none
+        acceptsMouseMovedEvents = true
+
+        taskbarView = TaskbarView()
+        contentView = taskbarView
+
+        // helps filter out this window from the thumbnails
+        setAccessibilitySubrole(.unknown)
+        setAccessibilityLabel("Taskbar")
+
+        updateAppearance()
+    }
+
+    func updateAppearance() {
+        hasShadow = true
+        appearance = NSAppearance(named: Appearance.currentTheme == .dark ? .vibrantDark : .vibrantLight)
+    }
+
+    func positionAtScreenBottom(_ screen: NSScreen) {
+        let frame = TaskbarTestable.taskbarFrame(screenFrame: screen.frame, visibleFrame: screen.visibleFrame,
+            taskbarHeight: Preferences.taskbarHeight)
+        setFrame(frame, display: true)
+    }
+
+    func updateContents(_ windows: [Window]) {
+        taskbarView.updateItems(windows)
+    }
+
+    override var canBecomeKey: Bool { true }
+}

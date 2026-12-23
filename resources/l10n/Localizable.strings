@@ -1,5 +1,35 @@
 /* No comment provided by engineer. */
-"About" = "About";
+"%@ now has a Pro tier" = "%@ now has a Pro tier";
+
+/* No comment provided by engineer. */
+"%@ — last seen %@" = "%1$@ — last seen %2$@";
+
+/* Illustration: search.browse */
+"12 windows to browse" = "12 windows to browse";
+
+/* Illustration: search.match */
+"2 matching windows" = "2 matching windows";
+
+/* No comment provided by engineer. */
+"3-finger Horizontal Swipe" = "3-finger Horizontal Swipe";
+
+/* No comment provided by engineer. */
+"3-finger Vertical Swipe" = "3-finger Vertical Swipe";
+
+/* No comment provided by engineer. */
+"4-finger Horizontal Swipe" = "4-finger Horizontal Swipe";
+
+/* No comment provided by engineer. */
+"4-finger Vertical Swipe" = "4-finger Vertical Swipe";
+
+/* No comment provided by engineer. */
+"A debug profile (versions, settings, hardware) is attached to help diagnose the issue." = "A debug profile (versions, settings, hardware) is attached to help diagnose the issue.";
+
+/* Illustration: page.recipe1 */
+"A little time." = "A little time.";
+
+/* No comment provided by engineer. */
+"A new version of AltTab is available" = "A new version of AltTab is available";
 
 /* Menubar option. %@ is AltTab */
 "About %@" = "About %@";
@@ -8,40 +38,58 @@
 "Accessibility" = "Accessibility";
 
 /* No comment provided by engineer. */
-"Acknowledgments" = "Acknowledgments";
+"Activate" = "Activate";
+
+/* No comment provided by engineer. */
+"Activate your Pro license" = "Activate your Pro license";
+
+/* No comment provided by engineer. */
+"Activation failed" = "Activation failed";
 
 /* No comment provided by engineer. */
 "Active app" = "Active app";
 
+/* Illustration: shortcut.active */
+"Active App Only" = "Active App Only";
+
 /* No comment provided by engineer. */
 "Active screen" = "Active screen";
+
+/* Button in the application picker */
+"Add" = "Add";
+
+/* No comment provided by engineer. */
+"Add a pattern" = "Add a pattern";
+
+/* No comment provided by engineer. */
+"Add a running app" = "Add a running app";
+
+/* No comment provided by engineer. */
+"Add an app from disk" = "Add an app from disk";
 
 /* No comment provided by engineer. */
 "Additional controls" = "Additional controls";
 
 /* No comment provided by engineer. */
-"Additional controls…" = "Additional controls…";
+"After keys are released" = "After keys are released";
 
-/* No comment provided by engineer. */
-"Advanced" = "Advanced";
-
-/* No comment provided by engineer. */
-"After release" = "After release";
-
-/* No comment provided by engineer. */
-"Align windows" = "Align windows";
+/* What remains free after the Pro trial */
+"After that, window switching and thumbnails stay free. Search, extra styles, Auto Size, and additional shortcuts require Pro." = "After that, window switching and thumbnails stay free. Search, extra styles, Auto Size, and additional shortcuts require Pro.";
 
 /* No comment provided by engineer. */
 "All apps" = "All apps";
 
 /* No comment provided by engineer. */
-"All data from this form will be made public, as a ticket on github.com" = "All data from this form will be made public, as a ticket on github.com";
+"All Macs covered by this team license are in use. Ask your license manager to free a place in My Account." = "All Macs covered by this team license are in use. Ask your license manager to free a place in My Account.";
 
 /* No comment provided by engineer. */
 "All screens" = "All screens";
 
 /* No comment provided by engineer. */
 "All Spaces" = "All Spaces";
+
+/* Illustration: shortcut.all */
+"All Windows" = "All Windows";
 
 /* No comment provided by engineer. */
 "Allowed" = "Allowed";
@@ -50,16 +98,46 @@
 "Alphabetical Order" = "Alphabetical Order";
 
 /* No comment provided by engineer. */
+"AltTab couldn’t access the keyboard or mouse. You can try again or quit AltTab." = "AltTab couldn’t access the keyboard or mouse. You can try again or quit AltTab.";
+
+/* No comment provided by engineer. */
+"AltTab couldn’t start." = "AltTab couldn’t start.";
+
+/* No comment provided by engineer. */
 "AltTab crashed last time you used it. Sending a crash report will help get the issue fixed" = "AltTab crashed last time you used it. Sending a crash report will help get the issue fixed";
 
-/* No comment provided by engineer. */
-"AltTab is currently set to show Applications. This setting is only available when AltTab is set to show Windows." = "AltTab is currently set to show Applications. This setting is only available when AltTab is set to show Windows.";
+/* Permission guide; placeholder is the Done button */
+"AltTab doesn’t support app-specific access. Click %@" = "AltTab doesn’t support app-specific access. Click %@";
 
-/* Menubar callout */
-"AltTab is running without Screen Recording permissions. Thumbnails won’t show." = "AltTab is running without Screen Recording permissions. Thumbnails won’t show.";
+/* Onboarding popover */
+"AltTab is ready" = "AltTab is ready";
+
+/* Menubar callout. %@ is one or more feature names, e.g. Thumbnails */
+"AltTab is running without Screen Recording permissions. %@ won’t show." = "AltTab is running without Screen Recording permissions. %@ won’t show.";
+
+/* Permission guide */
+"AltTab needs access to all apps to switch between their windows." = "AltTab needs access to all apps to switch between their windows.";
 
 /* No comment provided by engineer. */
-"AltTab needs some permissions" = "AltTab needs some permissions";
+"AltTab preferences file is a symlink. macOS doesn’t support symlink for preferences. Please use a valid file instead of a symlink here:" = "AltTab preferences file is a symlink. macOS doesn’t support symlink for preferences. Please use a valid file instead of a symlink here:";
+
+/* No comment provided by engineer. */
+"AltTab preferences file isn’t writable by your account. Please fix ownership and permissions of the file here:" = "AltTab preferences file isn’t writable by your account. Please fix ownership and permissions of the file here:";
+
+/* No comment provided by engineer. */
+"AltTab Pro" = "AltTab Pro";
+
+/* No comment provided by engineer. */
+"AltTab Pro is still here" = "AltTab Pro is still here";
+
+/* Permissions window title */
+"AltTab requires some permissions" = "AltTab requires some permissions";
+
+/* Permissions window */
+"AltTab requires this permission to focus windows for you." = "AltTab requires this permission to focus windows for you.";
+
+/* Permissions window */
+"AltTab requires this permission to show you pictures of each window." = "AltTab requires this permission to show you pictures of each window.";
 
 /* No comment provided by engineer. */
 "AltTab will show if the window is currently minimized or fullscreen with a status icon." = "AltTab will show if the window is currently minimized or fullscreen with a status icon.";
@@ -76,20 +154,20 @@
 /* No comment provided by engineer. */
 "Animations" = "Animations";
 
-/* No comment provided by engineer. */
-"Animations…" = "Animations…";
-
-/* No comment provided by engineer. */
-"App (BundleID starting with)" = "App (BundleID starting with)";
-
-/* No comment provided by engineer. */
+/* Illustration: style.app-icons */
 "App Icons" = "App Icons";
+
+/* No comment provided by engineer. */
+"App Icons & Titles styles" = "App Icons & Titles styles";
 
 /* No comment provided by engineer. */
 "App is hidden" = "App is hidden";
 
 /* No comment provided by engineer. */
 "App is running but has no open window" = "App is running but has no open window";
+
+/* No comment provided by engineer. */
+"App under the cursor" = "App under the cursor";
 
 /* No comment provided by engineer. */
 "Apparition delay of Switcher" = "Apparition delay of Switcher";
@@ -104,28 +182,49 @@
 "Application Name - Window Title" = "Application Name - Window Title";
 
 /* No comment provided by engineer. */
-"Applications" = "Applications";
+"Applies in other Appearances" = "Applies in other Appearances";
 
 /* No comment provided by engineer. */
-"Are you sure you don’t want a response?" = "Are you sure you don’t want a response?";
+"Arrow keys" = "Arrow keys";
+
+/* No comment provided by engineer. */
+"Arrow keys already assigned to other actions:\n%@" = "Arrow keys already assigned to other actions:\n%@";
 
 /* No comment provided by engineer. */
 "Ask whether to send crash reports" = "Ask whether to send crash reports";
 
 /* No comment provided by engineer. */
+"Auto" = "Auto";
+
+/* Illustration: size.auto */
+"Auto Size" = "Auto Size";
+
+/* No comment provided by engineer. */
+"Auto Size — larger previews with few windows, more at once with many" = "Auto Size — larger previews with few windows, more at once with many";
+
+/* No comment provided by engineer. */
 "Auto-install updates periodically" = "Auto-install updates periodically";
 
 /* No comment provided by engineer. */
-"Blacklists" = "Blacklists";
+"Automatic activation failed" = "Automatic activation failed";
+
+/* Illustration: window.breakfast */
+"Breakfast" = "Breakfast";
+
+/* No comment provided by engineer. */
+"Brief description of the bug" = "Brief description of the bug";
+
+/* No comment provided by engineer. */
+"Brief description of the change" = "Brief description of the change";
+
+/* No comment provided by engineer. */
+"Bundle ID" = "Bundle ID";
 
 /* No comment provided by engineer. */
 "Cancel" = "Cancel";
 
 /* No comment provided by engineer. */
-"Cancel and hide" = "Cancel and hide";
-
-/* No comment provided by engineer. */
-"Center" = "Center";
+"Capture windows in the background" = "Capture windows in the background";
 
 /* No comment provided by engineer. */
 "Check for updates now…" = "Check for updates now…";
@@ -139,6 +238,24 @@
 /* Menubar option */
 "Check permissions…" = "Check permissions…";
 
+/* Onboarding popover; opens Settings on Appearance */
+"Choose a style" = "Choose a style";
+
+/* No comment provided by engineer. */
+"Choose which windows to switch between" = "Choose which windows to switch between";
+
+/* Permission guide: plus button, AltTab */
+"Click %1$@ below the app list, then choose %2$@" = "Click %1$@ below the app list, then choose %2$@";
+
+/* Permission review: macOS acknowledgment button, final authorization button */
+"Click %1$@ in each section, then click %2$@" = "Click %1$@ in each section, then click %2$@";
+
+/* Permission guide; placeholder illustrates the Settings control */
+"Click %@" = "Click %@";
+
+/* Permissions window button */
+"Close" = "Close";
+
 /* No comment provided by engineer. */
 "Close window" = "Close window";
 
@@ -146,31 +263,82 @@
 "Conflicting shortcut" = "Conflicting shortcut";
 
 /* No comment provided by engineer. */
+"Continue" = "Continue";
+
+/* Permissions window */
+"Continue without thumbnails" = "Continue without thumbnails";
+
+/* No comment provided by engineer. */
 "Controls" = "Controls";
+
+/* LetsMove replacement alert */
+"Could not move to Applications folder" = "Could not move to Applications folder";
+
+/* No comment provided by engineer. */
+"Couldn't deactivate that machine" = "Couldn't deactivate that machine";
+
+/* No comment provided by engineer. */
+"Couldn't save your license to the macOS Keychain. Please share the details below with the developer." = "Couldn't save your license to the macOS Keychain. Please share the details below with the developer.";
+
+/* No comment provided by engineer. */
+"Couldn't submit feedback" = "Couldn't submit feedback";
 
 /* No comment provided by engineer. */
 "Crash reports policy" = "Crash reports policy";
 
 /* No comment provided by engineer. */
+"Create GitHub issue" = "Create GitHub issue";
+
+/* No comment provided by engineer. */
 "Cursor follows focus" = "Cursor follows focus";
 
 /* No comment provided by engineer. */
-"Customize App Icons style…" = "Customize App Icons style…";
-
-/* No comment provided by engineer. */
-"Customize Thumbnails style…" = "Customize Thumbnails style…";
-
-/* No comment provided by engineer. */
-"Customize Titles style…" = "Customize Titles style…";
+"Customize more…" = "Customize more…";
 
 /* No comment provided by engineer. */
 "Dark" = "Dark";
 
 /* No comment provided by engineer. */
-"Disabled" = "Disabled";
+"Dark Mode, live preview, window controls, trackpad gestures, and more" = "Dark Mode, live preview, window controls, trackpad gestures, and more";
 
 /* No comment provided by engineer. */
-"Do nothing" = "Do nothing";
+"Deactivate and activate here" = "Deactivate and activate here";
+
+/* No comment provided by engineer. */
+"Deactivate license" = "Deactivate license";
+
+/* No comment provided by engineer. */
+"Deactivate license on this machine" = "Deactivate license on this machine";
+
+/* No comment provided by engineer. */
+"Deactivation failed" = "Deactivation failed";
+
+/* No comment provided by engineer. */
+"Deactivation was rejected by the server." = "Deactivation was rejected by the server.";
+
+/* Menubar option */
+"Debug Logs" = "Debug Logs";
+
+/* Name of the Accessibility permission since macOS 27: the first half of \"Device Control and Data Access\", as System Settings shows it */
+"Device Control" = "Device Control";
+
+/* Illustration: window.dinner */
+"Dinner" = "Dinner";
+
+/* No comment provided by engineer. */
+"Disabled" = "Disabled";
+
+/* LetsMove replacement alert */
+"Do Not Move" = "Do Not Move";
+
+/* No comment provided by engineer. */
+"Don't hide" = "Don't hide";
+
+/* Stops reminders about Pro */
+"Don't mention again" = "Don't mention again";
+
+/* No comment provided by engineer. */
+"Don't show discovery tips again" = "Don't show discovery tips again";
 
 /* No comment provided by engineer. */
 "Done" = "Done";
@@ -181,8 +349,35 @@
 /* No comment provided by engineer. */
 "Don’t send" = "Don’t send";
 
+/* Illustration: comparison.during */
+"During your trial" = "During your trial";
+
+/* No comment provided by engineer. */
+"e.g. com.example.app" = "e.g. com.example.app";
+
+/* No comment provided by engineer. */
+"e.g. Debug" = "e.g. Debug";
+
+/* No comment provided by engineer. */
+"Enable taskbar" = "Enable taskbar";
+
 /* No comment provided by engineer. */
 "End" = "End";
+
+/* Closes the celebration after a Pro license is activated */
+"Enjoy!" = "Enjoy!";
+
+/* No comment provided by engineer. */
+"Enter license key" = "Enter license key";
+
+/* No comment provided by engineer. */
+"Exceptions" = "Exceptions";
+
+/* No comment provided by engineer. */
+"Export settings…" = "Export settings…";
+
+/* No comment provided by engineer. */
+"Extra shortcut uses during your trial: %@" = "Extra shortcut uses during your trial: %@";
 
 /* No comment provided by engineer. */
 "Fade in animation of Preview" = "Fade in animation of Preview";
@@ -191,7 +386,31 @@
 "Fade out animation of Switcher" = "Fade out animation of Switcher";
 
 /* No comment provided by engineer. */
+"Failed to import settings" = "Failed to import settings";
+
+/* No comment provided by engineer. */
+"Feature" = "Feature";
+
+/* No comment provided by engineer. */
+"Filtering" = "Filtering";
+
+/* No comment provided by engineer. */
+"Find a window by typing" = "Find a window by typing";
+
+/* Illustration: size.fixed */
+"Fixed size" = "Fixed size";
+
+/* No comment provided by engineer. */
+"Focus" = "Focus";
+
+/* No comment provided by engineer. */
 "Focus selected window" = "Focus selected window";
+
+/* No comment provided by engineer. */
+"Font size" = "Font size";
+
+/* No comment provided by engineer. */
+"Free" = "Free";
 
 /* No comment provided by engineer. */
 "Fullscreen/Defullscreen window" = "Fullscreen/Defullscreen window";
@@ -202,20 +421,45 @@
 /* No comment provided by engineer. */
 "Gesture" = "Gesture";
 
-/* Menubar callout button */
+/* No comment provided by engineer. */
+"Get more from AltTab with Pro" = "Get more from AltTab with Pro";
+
+/* Menubar option */
+"Get Pro" = "Get Pro";
+
+/* No comment provided by engineer. */
+"Get Pro for this version" = "Get Pro for this version";
+
+/* No comment provided by engineer. */
+"Get Pro to keep these features" = "Get Pro to keep these features";
+
+/* No comment provided by engineer. */
+"Give different groups of windows their own shortcuts." = "Give different groups of windows their own shortcuts.";
+
+/* No comment provided by engineer. */
+"Give your previews more room" = "Give your previews more room";
+
+/* No comment provided by engineer. */
+"Go back" = "Go back";
+
+/* Menubar callout button
+   Permissions window button */
 "Grant permission" = "Grant permission";
+
+/* No comment provided by engineer. */
+"Group apps" = "Group apps";
+
+/* No comment provided by engineer. */
+"Group tabs" = "Group tabs";
+
+/* No comment provided by engineer. */
+"Help improve AltTab" = "Help improve AltTab";
 
 /* No comment provided by engineer. */
 "Hide" = "Hide";
 
 /* No comment provided by engineer. */
-"Hide app badges" = "Hide app badges";
-
-/* No comment provided by engineer. */
 "Hide colored circles on mouse hover" = "Hide colored circles on mouse hover";
-
-/* %@ is AltTab */
-"Hide in %@" = "Hide in %@";
 
 /* No comment provided by engineer. */
 "Hide Space number labels" = "Hide Space number labels";
@@ -224,22 +468,61 @@
 "Hide status icons" = "Hide status icons";
 
 /* No comment provided by engineer. */
+"Hide windows" = "Hide windows";
+
+/* No comment provided by engineer. */
 "Hide/Show app" = "Hide/Show app";
 
 /* No comment provided by engineer. */
 "Hold" = "Hold";
 
-/* No comment provided by engineer. */
-"Horizontal Swipe with Four Fingers" = "Horizontal Swipe with Four Fingers";
+/* Onboarding popover, above the key to keep down */
+"hold" = "hold";
 
-/* No comment provided by engineer. */
-"Horizontal Swipe with Three Fingers" = "Horizontal Swipe with Three Fingers";
+/* LetsMove replacement alert */
+"I can move myself to the Applications folder if you'd like." = "I can move myself to the Applications folder if you'd like.";
 
 /* No comment provided by engineer. */
 "I think the app could be improved with…" = "I think the app could be improved with…";
 
 /* No comment provided by engineer. */
-"Ignore shortcuts when active" = "Ignore shortcuts when active";
+"Icon size" = "Icon size";
+
+/* Illustration: window.ideas */
+"Ideas" = "Ideas";
+
+/* No comment provided by engineer. */
+"Ignore shortcuts" = "Ignore shortcuts";
+
+/* No comment provided by engineer. */
+"Import settings…" = "Import settings…";
+
+/* No comment provided by engineer. */
+"Invalid license key." = "Invalid license key.";
+
+/* No comment provided by engineer. */
+"It's still here whenever you need it" = "It's still here whenever you need it";
+
+/* No comment provided by engineer. */
+"Item height" = "Item height";
+
+/* Illustration: search.query, window.japan */
+"Japan" = "Japan";
+
+/* Illustration: page.japan, window.japan */
+"Japan itinerary" = "Japan itinerary";
+
+/* Illustration: page.japan-plans, window.japan-plans */
+"Japan plans" = "Japan plans";
+
+/* Illustration: page.japan, window.japan, window.japan-trip */
+"Japan trip" = "Japan trip";
+
+/* No comment provided by engineer. */
+"Keep holding %@ then press %@" = "Keep holding %1$@ then press %2$@";
+
+/* No comment provided by engineer. */
+"Keep Thumbnails" = "Keep Thumbnails";
 
 /* No comment provided by engineer. */
 "Language" = "Language";
@@ -254,13 +537,31 @@
 "Later" = "Later";
 
 /* No comment provided by engineer. */
-"Latest releases" = "Latest releases";
+"License doesn't cover this version" = "License doesn't cover this version";
 
 /* No comment provided by engineer. */
-"Leading" = "Leading";
+"License will remain valid and usable to activate AltTab on any machine" = "License will remain valid and usable to activate AltTab on any machine";
 
 /* No comment provided by engineer. */
 "Light" = "Light";
+
+/* No comment provided by engineer. */
+"Lost your license key?" = "Lost your license key?";
+
+/* Illustration: window.lunch */
+"Lunch" = "Lunch";
+
+/* No comment provided by engineer. */
+"Machine %@" = "Machine %@";
+
+/* No comment provided by engineer. */
+"macOS reserves ⌘⌥⎋, ⌘⌥⇧⎋, and ⌘⌥⇧⌃⎋ for Force Quit and they cannot be unbound. AltTab cannot use them.\n\nYour change would assign one of these to: %@." = "macOS reserves ⌘⌥⎋, ⌘⌥⇧⎋, and ⌘⌥⇧⌃⎋ for Force Quit and they cannot be unbound. AltTab cannot use them.\n\nYour change would assign one of these to: %@.";
+
+/* No comment provided by engineer. */
+"Manage activations, view receipts, etc" = "Manage activations, view receipts, etc";
+
+/* No comment provided by engineer. */
+"Maybe later" = "Maybe later";
 
 /* No comment provided by engineer. */
 "Medium" = "Medium";
@@ -277,8 +578,17 @@
 /* No comment provided by engineer. */
 "Miscellaneous" = "Miscellaneous";
 
+/* LetsMove replacement alert */
+"Move to Applications Folder" = "Move to Applications Folder";
+
+/* LetsMove replacement alert */
+"Move to Applications folder?" = "Move to Applications folder?";
+
 /* No comment provided by engineer. */
 "Multiple screens" = "Multiple screens";
+
+/* No comment provided by engineer. */
+"My Account" = "My Account";
 
 /* No comment provided by engineer. */
 "Never" = "Never";
@@ -286,53 +596,113 @@
 /* No comment provided by engineer. */
 "Never send crash reports" = "Never send crash reports";
 
+/* Permissions window: a step the user hasn't reached yet */
+"Next" = "Next";
+
+/* No comment provided by engineer. */
+"No response from server." = "No response from server.";
+
+/* No comment provided by engineer. */
+"No Window" = "No Window";
+
 /* No comment provided by engineer. */
 "Non-active apps" = "Non-active apps";
 
 /* No comment provided by engineer. */
-"Not allowed" = "Not allowed";
+"Non-visible Spaces" = "Non-visible Spaces";
+
+/* Dismiss the one-time late Pro reminder */
+"Not now" = "Not now";
+
+/* Illustration: app.notes, window.checklist */
+"Notes" = "Notes";
+
+/* Illustration: window.checklist */
+"Notes — List" = "Notes — List";
+
+/* No comment provided by engineer. */
+"OK" = "OK";
+
+/* Purchase terms shown before opening the website */
+"One-time purchase" = "One-time purchase";
+
+/* Illustration: shortcut.free-count */
+"Only 1 shortcut" = "Only 1 shortcut";
 
 /* No comment provided by engineer. */
 "Only on different screen" = "Only on different screen";
 
 /* No comment provided by engineer. */
-"Open Accessibility Settings…" = "Open Accessibility Settings…";
-
-/* No comment provided by engineer. */
-"Open Screen Recording Settings…" = "Open Screen Recording Settings…";
-
-/* No comment provided by engineer. */
-"Open System Settings to confirm, and continue" = "Open System Settings to confirm, and continue";
-
-/* No comment provided by engineer. */
 "Open Trackpad Settings…" = "Open Trackpad Settings…";
-
-/* No comment provided by engineer. */
-"Optional: email (if you want a reply)" = "Optional: email (if you want a reply)";
 
 /* No comment provided by engineer. */
 "Order windows by" = "Order windows by";
 
 /* No comment provided by engineer. */
-"Please fill in the form" = "Please fill in the form";
+"Ordering & Grouping" = "Ordering & Grouping";
 
 /* No comment provided by engineer. */
-"Policies" = "Policies";
+"Overridden in Shortcut:" = "Overridden in Shortcut:";
+
+/* macOS 27.3 permission choice */
+"Override System Protections" = "Override System Protections";
+
+/* No comment provided by engineer. */
+"Paste your license key:" = "Paste your license key:";
+
+/* Illustration: window.photos */
+"Photos" = "Photos";
+
+/* No comment provided by engineer. */
+"Pick a machine to deactivate so you can activate here." = "Pick a machine to deactivate so you can activate here.";
+
+/* LetsMove replacement alert */
+"Please drag AltTab into the Applications folder manually." = "Please drag AltTab into the Applications folder manually.";
+
+/* No comment provided by engineer. */
+"Please fill in the form" = "Please fill in the form";
+
+/* Onboarding popover, above the key to press */
+"press" = "press";
+
+/* Window search hint; placeholder is the configured keyboard shortcut */
+"Press %@" = "Press %@";
+
+/* Onboarding popover, once the shortcut was used; %@ is the keyboard shortcut */
+"Press %@ any time" = "Press %@ any time";
 
 /* No comment provided by engineer. */
 "Preview selected window" = "Preview selected window";
 
 /* No comment provided by engineer. */
-"Preview the selected window." = "Preview the selected window.";
+"Pro" = "Pro";
 
 /* No comment provided by engineer. */
-"Quit" = "Quit";
+"Pro activated" = "Pro activated";
 
-/* Menubar option. %@ is AltTab */
+/* %@ is the localized trial end date */
+"Pro is included until %@." = "Pro is included until %@.";
+
+/* No comment provided by engineer. */
+"Pro is ready" = "Pro is ready";
+
+/* No comment provided by engineer. */
+"Pro license activated for %@" = "Pro license activated for %@";
+
+/* No comment provided by engineer. */
+"Pro Lifetime activated" = "Pro Lifetime activated";
+
+/* No comment provided by engineer. */
+"Pro Lifetime license activated for %@" = "Pro Lifetime license activated for %@";
+
+/* %@ is AltTab */
 "Quit %@" = "Quit %@";
 
 /* No comment provided by engineer. */
 "Quit app" = "Quit app";
+
+/* Illustration: window.reading */
+"Reading" = "Reading";
 
 /* No comment provided by engineer. */
 "Recently Created First" = "Recently Created First";
@@ -340,17 +710,41 @@
 /* No comment provided by engineer. */
 "Recently Focused First" = "Recently Focused First";
 
+/* Illustration: window.recipes */
+"Recipes" = "Recipes";
+
+/* No comment provided by engineer. */
+"Recognize your apps at a glance" = "Recognize your apps at a glance";
+
+/* VoiceOver description of an app notification badge */
+"Red badge" = "Red badge";
+
+/* VoiceOver description of an app notification badge */
+"Red badge with number %@" = "Red badge with number %@";
+
+/* No comment provided by engineer. */
+"Reliable, fast window switching with high-quality thumbnails" = "Reliable, fast window switching with high-quality thumbnails";
+
 /* No comment provided by engineer. */
 "Remember my choice" = "Remember my choice";
+
+/* No comment provided by engineer. */
+"Report a bug" = "Report a bug";
+
+/* No comment provided by engineer. */
+"Report on current version" = "Report on current version";
 
 /* No comment provided by engineer. */
 "Reset settings and restart" = "Reset settings and restart";
 
 /* No comment provided by engineer. */
-"Reset settings and restart…" = "Reset settings and restart…";
-
-/* No comment provided by engineer. */
 "Restart Now" = "Restart Now";
+
+/* Illustration: window.recipes */
+"Safari — Food" = "Safari — Food";
+
+/* Illustration: window.japan */
+"Safari — Trip" = "Safari — Trip";
 
 /* No comment provided by engineer. */
 "Screen including menu bar" = "Screen including menu bar";
@@ -363,6 +757,27 @@
 
 /* No comment provided by engineer. */
 "Screen showing AltTab" = "Screen showing AltTab";
+
+/* No comment provided by engineer. */
+"Search" = "Search";
+
+/* No comment provided by engineer. */
+"Search — find a window by typing" = "Search — find a window by typing";
+
+/* No comment provided by engineer. */
+"Search, extra shortcuts and App Icons are a one-time purchase away." = "Search, extra shortcuts and App Icons are a one-time purchase away.";
+
+/* No comment provided by engineer. */
+"Searches started during your trial: %@" = "Searches started during your trial: %@";
+
+/* No comment provided by engineer. */
+"See your windows in a compact list" = "See your windows in a compact list";
+
+/* Permission guide: AltTab, Add button */
+"Select %1$@ then click %2$@" = "Select %1$@ then click %2$@";
+
+/* Permission guide: AltTab, minus button */
+"Select %1$@, then click %2$@ to remove its limited access" = "Select %1$@, then click %2$@ to remove its limited access";
 
 /* No comment provided by engineer. */
 "Select next window" = "Select next window";
@@ -385,50 +800,38 @@
 /* No comment provided by engineer. */
 "Send a crash report?" = "Send a crash report?";
 
-/* No comment provided by engineer. */
-"Send anyway" = "Send anyway";
-
-/* No comment provided by engineer. */
-"Send debug profile (CPU, memory, etc)" = "Send debug profile (CPU, memory, etc)";
-
-/* No comment provided by engineer. */
+/* Menubar option */
 "Send feedback" = "Send feedback";
 
-/* Menubar option */
-"Send feedback…" = "Send feedback…";
+/* No comment provided by engineer. */
+"Sending…" = "Sending…";
+
+/* No comment provided by engineer. */
+"Settings imported" = "Settings imported";
 
 /* Menubar option */
 "Settings…" = "Settings…";
 
-/* No comment provided by engineer. */
-"Share improvement ideas, or report bugs" = "Share improvement ideas, or report bugs";
+/* Illustration: window.shopping */
+"Shopping" = "Shopping";
 
 /* No comment provided by engineer. */
-"Shortcut 1" = "Shortcut 1";
+"Shortcut" = "Shortcut";
 
 /* No comment provided by engineer. */
-"Shortcut 2" = "Shortcut 2";
+"Shortcut already assigned to: %@" = "Shortcut already assigned to: %@";
 
 /* No comment provided by engineer. */
-"Shortcut 3" = "Shortcut 3";
+"Shortcuts" = "Shortcuts";
 
 /* No comment provided by engineer. */
-"Shortcut already assigned to another action: %@" = "Shortcut already assigned to another action: %@";
-
-/* No comment provided by engineer. */
-"Shortcuts When Active" = "Shortcuts When Active";
-
-/* No comment provided by engineer. */
-"Shortcuts when active…" = "Shortcuts when active…";
+"Shortcuts when active" = "Shortcuts when active";
 
 /* Menubar option */
 "Show" = "Show";
 
 /* No comment provided by engineer. */
-"Show & Hide" = "Show & Hide";
-
-/* No comment provided by engineer. */
-"Show an item in the switcher for each window, or for each application. Windows will be focused, whereas applications will be activated." = "Show an item in the switcher for each window, or for each application. Windows will be focused, whereas applications will be activated.";
+"Show all windows" = "Show all windows";
 
 /* No comment provided by engineer. */
 "Show apps with no open window" = "Show apps with no open window";
@@ -437,13 +840,13 @@
 "Show at the end" = "Show at the end";
 
 /* No comment provided by engineer. */
+"Show details (for support)" = "Show details (for support)";
+
+/* No comment provided by engineer. */
 "Show fullscreen windows" = "Show fullscreen windows";
 
 /* No comment provided by engineer. */
 "Show hidden windows" = "Show hidden windows";
-
-/* No comment provided by engineer. */
-"Show in switcher" = "Show in switcher";
 
 /* No comment provided by engineer. */
 "Show minimized windows" = "Show minimized windows";
@@ -452,7 +855,16 @@
 "Show on" = "Show on";
 
 /* No comment provided by engineer. */
-"Show standard tabs as windows" = "Show standard tabs as windows";
+"Show one window per app" = "Show one window per app";
+
+/* No comment provided by engineer. */
+"Show only %@ windows (active app)" = "Show only %@ windows (active app)";
+
+/* No comment provided by engineer. */
+"Show separate window for each tab" = "Show separate window for each tab";
+
+/* No comment provided by engineer. */
+"Show single window for all tabs" = "Show single window for all tabs";
 
 /* No comment provided by engineer. */
 "Show titles" = "Show titles";
@@ -475,11 +887,11 @@
 /* No comment provided by engineer. */
 "Small" = "Small";
 
-/* No comment provided by engineer. */
-"Some apps like Finder or Preview use standard tabs which act like independent windows. Some other apps like web browsers use custom tabs which act in unique ways and are not actual windows. AltTab can't list those separately." = "Some apps like Finder or Preview use standard tabs which act like independent windows. Some other apps like web browsers use custom tabs which act in unique ways and are not actual windows. AltTab can't list those separately.";
+/* Illustration: page.recipe2 */
+"Something good." = "Something good.";
 
 /* No comment provided by engineer. */
-"Source code repository" = "Source code repository";
+"Source code" = "Source code";
 
 /* No comment provided by engineer. */
 "Space Order" = "Space Order";
@@ -490,6 +902,12 @@
 /* No comment provided by engineer. */
 "Start at login" = "Start at login";
 
+/* No comment provided by engineer. */
+"Styles" = "Styles";
+
+/* No comment provided by engineer. */
+"Suggest a change" = "Suggest a change";
+
 /* Menubar option */
 "Support this project" = "Support this project";
 
@@ -497,73 +915,175 @@
 "Switch between 3 different styles. You can customize them." = "Switch between 3 different styles. You can customize them.";
 
 /* No comment provided by engineer. */
+"Sync with global value" = "Sync with global value";
+
+/* No comment provided by engineer. */
 "System" = "System";
+
+/* macOS 27.3 permission pane */
+"System & App Protection Override" = "System & App Protection Override";
 
 /* No comment provided by engineer. */
 "System Default" = "System Default";
 
 /* No comment provided by engineer. */
+"Taskbar" = "Taskbar";
+
+/* No comment provided by engineer. */
+"Taskbar height" = "Taskbar height";
+
+/* No comment provided by engineer. */
+"Taskbar settings" = "Taskbar settings";
+
+/* Onboarding popover, once the shortcut was used */
+"That's it" = "That's it";
+
+/* No comment provided by engineer. */
+"The application needs to restart to apply the imported settings." = "The application needs to restart to apply the imported settings.";
+
+/* No comment provided by engineer. */
 "The application needs to restart to apply the language change." = "The application needs to restart to apply the language change.";
 
 /* No comment provided by engineer. */
-"The ⌘⎋ (command+escape) shortcut may be used by macOS for GameOverlay.\n\nYour change would assign it to: %@.\n\nIf you want to continue, make sure that the GameOverlay shortcut is disabled.\nAlso note that macOS has reported bugs where the shortcut may still interfere while disabled." = "The ⌘⎋ (command+escape) shortcut may be used by macOS for GameOverlay.\n\nYour change would assign it to: %@.\n\nIf you want to continue, make sure that the GameOverlay shortcut is disabled.\nAlso note that macOS has reported bugs where the shortcut may still interfere while disabled.";
-
-/* No comment provided by engineer. */
-"The ⎋ (escape) key is reserved by some macOS shortcuts (e.g. ⌘⌥⎋ will show the Force Quit Applications window).\n\nYour change would assign it to: %@.\n\nIf you want to use ⎋, make sure that Hold modifiers are neither: ⌘⌥, ⌘⌥⇧, or ⌘⌥⇧⌃" = "The ⎋ (escape) key is reserved by some macOS shortcuts (e.g. ⌘⌥⎋ will show the Force Quit Applications window).\n\nYour change would assign it to: %@.\n\nIf you want to use ⎋, make sure that Hold modifiers are neither: ⌘⌥, ⌘⌥⇧, or ⌘⌥⇧⌃";
+"The server didn't accept the submission. Check your internet connection and try again — your draft is preserved." = "The server didn't accept the submission. Check your internet connection and try again — your draft is preserved.";
 
 /* No comment provided by engineer. */
 "Theme" = "Theme";
 
 /* No comment provided by engineer. */
-"This permission is needed to focus windows after you release the shortcut" = "This permission is needed to focus windows after you release the shortcut";
+"This license is already activated elsewhere" = "This license is already activated elsewhere";
 
 /* No comment provided by engineer. */
-"This permission is needed to show thumbnails and preview of open windows" = "This permission is needed to show thumbnails and preview of open windows";
+"This license is already activated on the maximum number of machines. Deactivate one to continue." = "This license is already activated on the maximum number of machines. Deactivate one to continue.";
 
 /* No comment provided by engineer. */
+"This version needs a newer license" = "This version needs a newer license";
+
+/* LetsMove replacement alert */
+"This will keep your Downloads folder uncluttered." = "This will keep your Downloads folder uncluttered.";
+
+/* Illustration: style.thumbnails */
 "Thumbnails" = "Thumbnails";
 
-/* No comment provided by engineer. */
-"Title" = "Title";
+/* Menubar callout subject */
+"Thumbnails and window previews" = "Thumbnails and window previews";
 
 /* No comment provided by engineer. */
 "Title truncation" = "Title truncation";
 
-/* No comment provided by engineer. */
+/* Illustration: style.titles */
 "Titles" = "Titles";
+
+/* Illustration: page.route */
+"Tokyo · Hakone · Kyoto" = "Tokyo · Hakone · Kyoto";
 
 /* No comment provided by engineer. */
 "Trackpad haptic feedback" = "Trackpad haptic feedback";
 
 /* No comment provided by engineer. */
-"Trigger shortcut" = "Trigger shortcut";
+"Trial expired" = "Trial expired";
+
+/* No comment provided by engineer. */
+"Trial: %d days remaining" = "Trial: %d days remaining";
+
+/* No comment provided by engineer. */
+"Trigger" = "Trigger";
+
+/* Illustration: window.checklist */
+"Trip checklist" = "Trip checklist";
+
+/* Illustration: window.checklist */
+"Trip list" = "Trip list";
+
+/* No comment provided by engineer. */
+"Try a different window style" = "Try a different window style";
+
+/* No comment provided by engineer. */
+"Try again" = "Try again";
+
+/* No comment provided by engineer. */
+"Try all four Pro features." = "Try all four Pro features.";
+
+/* Onboarding popover */
+"Try it right now" = "Try it right now";
 
 /* No comment provided by engineer. */
 "Unassign existing shortcut and continue" = "Unassign existing shortcut and continue";
 
 /* No comment provided by engineer. */
+"Unexpected response from server." = "Unexpected response from server.";
+
+/* No comment provided by engineer. */
+"Unlimited access to all four Pro features" = "Unlimited access to all four Pro features";
+
+/* No comment provided by engineer. */
+"Unlock extra shortcuts with Pro" = "Unlock extra shortcuts with Pro";
+
+/* No comment provided by engineer. */
+"Unlock Search with Pro" = "Unlock Search with Pro";
+
+/* No comment provided by engineer. */
+"Unlock the App Icons style with Pro" = "Unlock the App Icons style with Pro";
+
+/* No comment provided by engineer. */
+"Unlock the Titles style with Pro" = "Unlock the Titles style with Pro";
+
+/* Illustration: shortcut.count */
+"Up to 9 shortcuts" = "Up to 9 shortcuts";
+
+/* No comment provided by engineer. */
+"Update now" = "Update now";
+
+/* No comment provided by engineer. */
 "Updates policy" = "Updates policy";
 
 /* No comment provided by engineer. */
-"Use the app without this permission. Thumbnails won’t show." = "Use the app without this permission. Thumbnails won’t show.";
+"Usage" = "Usage";
+
+/* No comment provided by engineer. */
+"Use App Icons" = "Use App Icons";
+
+/* No comment provided by engineer. */
+"Use Titles" = "Use Titles";
 
 /* No comment provided by engineer. */
 "Version" = "Version";
 
 /* No comment provided by engineer. */
-"Vertical Swipe with Four Fingers" = "Vertical Swipe with Four Fingers";
-
-/* No comment provided by engineer. */
-"Vertical Swipe with Three Fingers" = "Vertical Swipe with Three Fingers";
-
-/* No comment provided by engineer. */
 "View existing discussions" = "View existing discussions";
+
+/* No comment provided by engineer. */
+"Vim keys" = "Vim keys";
 
 /* No comment provided by engineer. */
 "Vim keys already assigned to other actions:\n%@" = "Vim keys already assigned to other actions:\n%@";
 
 /* No comment provided by engineer. */
 "Visible Spaces" = "Visible Spaces";
+
+/* No comment provided by engineer. */
+"Website" = "Website";
+
+/* Illustration: window.weekend */
+"Weekend" = "Weekend";
+
+/* Illustration: window.recipes */
+"Weekend recipes" = "Weekend recipes";
+
+/* No comment provided by engineer. */
+"Welcome to %@" = "Welcome to %@";
+
+/* No comment provided by engineer. */
+"What did you expect? What happened? Steps to reproduce…" = "What did you expect? What happened? Steps to reproduce…";
+
+/* No comment provided by engineer. */
+"What happened, and what did you expect?" = "What happened, and what did you expect?";
+
+/* No comment provided by engineer. */
+"What would make AltTab more useful for you?" = "What would make AltTab more useful for you?";
+
+/* No comment provided by engineer. */
+"When disabled, avoids the macOS purple screen-recording indicator, and avoids flickers when playing DRM video. Thumbnails will be less up-to-date." = "When disabled, avoids the macOS purple screen-recording indicator, and avoids flickers when playing DRM video. Thumbnails will be less up-to-date.";
 
 /* No comment provided by engineer. */
 "When fullscreen" = "When fullscreen";
@@ -583,17 +1103,59 @@
 /* No comment provided by engineer. */
 "Window is on Space %d" = "Window is on Space %d";
 
+/* Menubar callout subject: the preview-selected-window feature */
+"Window previews" = "Window previews";
+
 /* No comment provided by engineer. */
 "Window Title" = "Window Title";
 
 /* No comment provided by engineer. */
-"Windows" = "Windows";
+"Window title contains" = "Window title contains";
+
+/* No comment provided by engineer. */
+"Window title does not contain" = "Window title does not contain";
+
+/* No comment provided by engineer. */
+"Windows under the cursor" = "Windows under the cursor";
+
+/* Permissions window */
+"Windows will show as app icons" = "Windows will show as app icons";
+
+/* No comment provided by engineer. */
+"With Pro" = "With Pro";
+
+/* Illustration: comparison.without */
+"Without Pro" = "Without Pro";
+
+/* Illustration: window.work */
+"Work" = "Work";
+
+/* No comment provided by engineer. */
+"You can change it anytime in Settings" = "You can change it anytime in Settings";
 
 /* No comment provided by engineer. */
 "You can’t undo this action." = "You can’t undo this action.";
 
 /* No comment provided by engineer. */
-"You didn’t write your email, thus can’t receive any response." = "You didn’t write your email, thus can’t receive any response.";
+"You may need to disable some conflicting system gestures" = "You may need to disable some conflicting system gestures";
 
 /* No comment provided by engineer. */
-"You may need to disable some conflicting system gestures" = "You may need to disable some conflicting system gestures";
+"You reached for AltTab Pro this week" = "You reached for AltTab Pro this week";
+
+/* No comment provided by engineer. */
+"You're running v%1$@. v%2$@ is available. The bug you're seeing may already be fixed — please update first and check before reporting." = "You're running v%1$@. v%2$@ is available. The bug you're seeing may already be fixed — please update first and check before reporting.";
+
+/* Usage count, then rounded number of 30-day months (2 to 12). Counts shortcut uses, not completed switches. */
+"You've used AltTab %@ times over the last %d months." = "You've used AltTab %1$@ times over the last %2$d months.";
+
+/* No comment provided by engineer. */
+"Your AltTab Pro trial has ended" = "Your AltTab Pro trial has ended";
+
+/* No comment provided by engineer. */
+"Your feedback will be submitted as a public GitHub issue." = "Your feedback will be submitted as a public GitHub issue.";
+
+/* Permissions setup is not finished */
+"Your Pro trial starts when AltTab is ready" = "Your Pro trial starts when AltTab is ready";
+
+/* No comment provided by engineer. */
+"Your settings reset every time AltTab restarts." = "Your settings reset every time AltTab restarts.";

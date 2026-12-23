@@ -15,14 +15,15 @@ module.exports = {
         }],
         '@semantic-release/release-notes-generator',
         ['@semantic-release/changelog', {
-            'changelogFile': 'docs/Changelog.md',
+            'changelogFile': 'changelog.md',
         }],
         ['@semantic-release/git', {
             'assets': [
-                'docs/Changelog.md',
+                'changelog.md',
                 'appcast.xml',
                 'README.md',
-                'docs/_layouts/default.html'
+                'docs/readme/main.svg',
+                'docs/contributors.md',
             ],
         }],
     ],

@@ -1,20 +1,16 @@
-<div align = center>
+<div align="center">
 
-# alt-tab-taskbar
+<a href="https://alt-tab.app/"><img src="docs/readme/main.svg" alt="AltTab — Find the right window. Keep your flow. See every window, even within the same app. Pick up where you left off. Download free for Mac." width="900"/></a>
 
-[![Screenshot](screenshot.png)](screenshot.png)
-
-**alt-tab-taskbar** brings the power of Windows alt-tab to macOS
-
-> **Note:** This is a personal fork that adds a Windows-style taskbar feature. For the official AltTab, visit [lwouis/alt-tab-macos](https://github.com/lwouis/alt-tab-macos).
+<a href="https://jb.gg/OpenSource"><img src="docs/readme/sponsor.svg" alt="Supported by JetBrains" width="900"/></a>
 
 </div>
 
-## Features
+## alt-tab-taskbar fork
 
-### Windows-style Taskbar
+This is a personal fork of [AltTab](https://github.com/lwouis/alt-tab-macos) that adds a **persistent Windows-style taskbar** at the bottom of the screen:
 
-This fork adds a **persistent Windows-style taskbar** at the bottom of the screen:
+[![Screenshot](screenshot.png)](screenshot.png)
 
 - Shows all open windows with app icons and titles
 - Click to focus any window instantly
@@ -24,36 +20,12 @@ This fork adds a **persistent Windows-style taskbar** at the bottom of the scree
 - Automatically adjusts maximized windows to leave room for the taskbar
 - Fully customizable: height, icon size, font size, and more
 
-Configure in **Preferences → Appearance → Taskbar**.
-
-## Building from Source
-
-### Prerequisites
-
-- macOS 10.13+
-- Xcode 12+
-- [CocoaPods](https://cocoapods.org/)
+Configure in **Settings → Appearance → Taskbar**.
 
 ### Build
 
 ```bash
-# Install dependencies
-pod install
-
-# Build Debug version
-xcodebuild -workspace alt-tab-macos.xcworkspace -scheme Debug -configuration Debug build
-
-# Build Release version
-xcodebuild -workspace alt-tab-macos.xcworkspace -scheme Release -configuration Release build
+xcodebuild -project alt-tab-macos.xcodeproj -scheme Debug -configuration Debug -derivedDataPath DerivedData
 ```
 
-### Run
-
-```bash
-# Open the built app (Debug)
-open ~/Library/Developer/Xcode/DerivedData/alt-tab-macos-*/Build/Products/Debug/AltTab.app
-
-# Or use Xcode to build and run
-open alt-tab-macos.xcworkspace
-# Then press Cmd+R in Xcode
-```
+See [ai/build.sh](ai/build.sh) and [ai/test.sh](ai/test.sh) for the scripts this fork is developed with.
